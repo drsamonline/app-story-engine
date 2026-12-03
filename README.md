@@ -1,5 +1,11 @@
 # app-story-engine
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-story-engine — A book the reader moves through: choices, carried state, and a trail of where you have been. Offline, no accounts." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
